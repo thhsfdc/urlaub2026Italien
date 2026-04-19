@@ -1,6 +1,8 @@
 # Aktivitäten & Ausflüge — Auswahl pro Tag
 
 > Pro Tag: gewählte Aktivität markiert mit `[X] AUSGEWÄHLT`. Alternativen bleiben dokumentiert für Spontanität / Wetter-Anpassung.
+> 
+> **Cache-Regel:** Wenn `🔎 recherchiert: TT.MM.YYYY` mit heutigem Datum vorhanden → Recherche überspringen.
 
 ## 📅 Tag 1 · Di 22.9 · Anreise Gardasee
 
@@ -28,6 +30,8 @@
   - 11:00 Ravello: Villa Rufolo (€8/pp)
   - 14:30 Villa Cimbrone — Belvedere dell'Infinito
   - Rückkehr ~18:30
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternativen
 - [ ] Positano + Sentiero degli Dei (besser Fr 2.10 → entfällt jetzt)
@@ -43,6 +47,8 @@
   - 14:00 Mittagessen mit Büffel-Mozzarella DOP
   - 15:30 Strand Paestum
   - Rückkehr ~18:00
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternativen
 - [ ] Cilento-Küste Tagesausflug (Palinuro, ~1,5h Fahrt)
@@ -67,6 +73,8 @@
   - 14:30 Abgüsse der Opfer + Lupanare
   - 16:30 Rückzug Salerno
   - 17:30 zurück in Tenuta Croce
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ✅ Montag = ruhigster Tag in Pompeii
 
@@ -85,6 +93,8 @@
   - 16:00 Capri-Stadt + Gardens of Augustus
   - 18:00 Rückfahrt
   - 20:00 Abendessen Salerno Hafen
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ⚠️ Alicost-Fahrplan im Oktober reduziert — vorab prüfen!
 
@@ -112,6 +122,8 @@
   - 20:00 Pizza Sorbillo / Da Michele zum Abendessen
   - 21:30 Zug zurück
   - 22:30 zurück in Tenuta Croce
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternative Neapel-Variante
 - [ ] Variante A: Vormittag Neapel (Spaccanapoli + Pizza zum Lunch, früh zurück)

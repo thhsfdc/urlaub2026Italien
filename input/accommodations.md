@@ -1,6 +1,8 @@
 # Quartiere — Auswahl & Alternativen
 
 > Pro Stop: gewählte Unterkunft markiert mit `[X] AUSGEWÄHLT`. Alternativen bleiben dokumentiert für späteren Wechsel.
+> 
+> **Cache-Regel:** Wenn `🔎 recherchiert: TT.MM.YYYY` mit heutigem Datum vorhanden → Recherche überspringen.
 
 ## 🇦🇹 Kirchberg/Tirol — Fr 18.9 → Di 22.9 (4 Nächte)
 
@@ -8,6 +10,8 @@
   - Private FeWo
   - 2 Personen
   - Status: ✅ Programm vor Ort: Ballonevent + Wanderungen
+  - 🔎 recherchiert: — (private Buchung, keine Webrecherche nötig)
+  - 🔗 Quelle: —
 
 ## 🇮🇹 Gardasee — Di 22.9 → Mi 23.9 (1 Nacht)
 
@@ -17,6 +21,8 @@
   - Zimmer: Panorama-Zimmer 22 qm
   - 2 Personen
   - Lage: Berge oberhalb Gardasee Ostufer
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternativen (für späteren Wechsel falls nötig)
 
@@ -33,6 +39,8 @@ Vulkansee in Lazio, ~480 km südlich vom Gardasee. Ankunft ~15:00, Zeit für Sch
   - 2 Personen
   - Lage: Bolsena, am bzw. nahe See
   - Status: ⏳ noch zu buchen
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternativen (für späteren Wechsel falls nötig)
 
@@ -54,6 +62,8 @@ Vulkansee in Lazio, ~480 km südlich vom Gardasee. Ankunft ~15:00, Zeit für Sch
   - Preis: ~€143/N → 8 Nächte = **€1.146**
   - Status: ⏳ noch zu buchen
   - ⚠️ Hinweis: Steinbruch im Tal kann tagsüber Lärm verursachen
+  - 🔎 recherchiert: ❌ ausstehend
+  - 🔗 Quelle: —
 
 ### Alternativen (verworfen wegen fehlender Küche / anderer Gründe)
 
