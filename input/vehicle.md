@@ -9,7 +9,9 @@
 | **Modell** | BMW i4 |
 | **Typ** | BEV (Battery Electric Vehicle) |
 | **Länge** | 4,78 m |
-| **Reichweite (Praxis)** | ~380 km bei gemischter Fahrweise |
+| **Reichweite (Praxis Autobahn)** | ~330 km |
+| **Reichweite (Praxis gemischt/Stadt)** | ~350 km |
+| **Reichweite (WLTP)** | ~380 km (nicht für Planung verwenden) |
 | **Verbrauch** | ~20 kWh / 100 km Autobahn |
 | **Lade-Standard** | CCS (Combined Charging System) |
 | **DC-Ladeleistung max** | bis 200 kW |
@@ -30,13 +32,16 @@
 - **Pro Nacht:** ~20-30 kWh möglich (8-10h Ladezeit)
 
 ### Kritische Lade-Punkte für diese Reise
-| Position | Bedeutung |
-|---|---|
-| **Ionity A22 Trento** | Erster Stop nach Brenner (Hinfahrt) |
-| **Ionity A1 Modena Nord** | Zentral Norditalien |
-| **Ionity A1 Firenze Nord** | Toskana |
-| **Ionity A3 Neapel** | ‼️ PFLICHT: 100% laden, danach kaum DC-Lader nach Süden |
-| **Ionity A1 Caserta** | Erster Stop Rückreise aus Süden |
+
+> ⚠️ **NEU EVALUIEREN:** Diese Punkte wurden manuell eingetragen und müssen bei der nächsten Routen-Berechnung per OCM/OSRM-API verifiziert werden. Bitte `🔎 verifiziert:` Datum ergänzen sobald geprüft.
+
+| Position | Bedeutung | Status |
+|---|---|---|
+| **Ionity A22 Trento** | Erster Stop nach Brenner (Hinfahrt) | 🔎 verifiziert: ❌ ausstehend |
+| **Ionity A1 Modena Nord** | Zentral Norditalien | 🔎 verifiziert: ❌ ausstehend |
+| **Ionity A1 Firenze Nord** | Toskana | 🔎 verifiziert: ❌ ausstehend |
+| **Ionity A3 Neapel** | ‼️ PFLICHT: 100% laden, danach kaum DC-Lader nach Süden | 🔎 verifiziert: ❌ ausstehend |
+| **Ionity A1 Caserta** | Erster Stop Rückreise aus Süden | 🔎 verifiziert: ❌ ausstehend |
 
 ## 📊 Berechnungs-Formel für Etappen
 
@@ -46,8 +51,8 @@ Für Claude bei Routen-Berechnung:
 Fahrzeit (min) = Distanz (km) / 90 * 60
    (90 km/h = realistischer Italien-Autobahn-Durchschnitt inkl. Maut/Pausen)
 
-Anzahl Ladestopps = floor((Distanz - 200) / 280) + 1, falls Distanz > 200 km
-   (Erste Reichweite ~380 km, danach Buffer für 200-280 km bis nächstem Stop)
+Anzahl Ladestopps = floor((Distanz - 250) / 280) + 1, falls Distanz > 250 km
+   (Praxisreichweite AB ~330 km, mit 80 km Puffer → spätestens bei 250 km laden)
 
 Ladezeit pro Stop = 35 Min (kombinieren mit Pause/Essen)
 
@@ -58,10 +63,7 @@ Gesamtzeit = Fahrzeit + (Anzahl Stopps × 35) + Pause
 
 ## 🅿️ Parken Süditalien
 
-- Tenuta Croce: ✅ Eigener Parkplatz auf Grundstück (laut Bewertungen sicher)
-- Pompeii: €15+/Tag, oft voll → besser per Zug ab Salerno
-- Neapel Centrum: nicht empfehlenswert → Zug nutzen
-- Capri: Auto bleibt am Festland (Salerno Hafen), Fähre rüber
+muss ermittelt werden basierend auf den Quartier und Ausflugs-Zielen
 
 ## 📱 Apps zum Installieren
 

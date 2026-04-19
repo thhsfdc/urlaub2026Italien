@@ -19,23 +19,35 @@
 | Mobilität | uneingeschränkt |
 | Sprachen | Deutsch, Englisch, etwas Italienisch |
 
-## 📋 Etappen-Tabelle (FIX)
+## 📋 Etappen-Tabelle
 
-| # | Datum | Wochentag | Von | Nach | Nächte |
-|---|---|---|---|---|---|
-| 1 | 18.09.2026 | Fr | Ottobrunn | Kirchberg/Tirol | 4 |
-| 2 | 22.09.2026 | Di | Kirchberg/Tirol (15:00 ab) | Gardasee (San Zeno di Montagna) | 1 |
-| 3 | 23.09.2026 | Mi | Gardasee | Bolsena | 1 |
-| 4 | 24.09.2026 | Do | Bolsena | Salerno (Tenuta Croce) | 8 |
-| 5 | 02.10.2026 | Fr | Salerno (Tenuta Croce) | Ottobrunn (direkt!) | — |
+| # | Datum | Wochentag | Von | Nach | Nächte | Status |
+|---|---|---|---|---|---|---|
+| 1 | 18.09.2026 | Fr | Ottobrunn | Kirchberg/Tirol | 4 | 🔒 FIX |
+| 2 | 22.09.2026 | Di | Kirchberg/Tirol (15:00 ab) | Gardasee (San Zeno di Montagna) | 1 | 🔒 Datum FIX · ⚠️ Uhrzeit FLEXIBEL — siehe unten |
+| 3 | 23.09.2026 | Mi | Gardasee | Bolsena | 1 | 🔒 FIX |
+| 4 | 24.09.2026 | Do | Bolsena | Salerno (Tenuta Croce) | 8 | 🔒 FIX |
+| 5 | 02.10.2026 | Fr | Salerno (Tenuta Croce) | Ottobrunn (direkt!) | — | 🔒 FIX |
 
 **Italien-Nächte gesamt:** 10 (1 + 1 + 8)
+
+### ⚠️ Kirchberg: Flexibler Abfahrts-Zeitpunkt Richtung Italien
+
+- **Anreise Kirchberg (Fr 18.09.):** 🔒 FIX — unveränderlich
+- **Aufenthalt Kirchberg (18.09.–22.09., 4 Nächte):** 🔒 FIX — gebucht, unveränderlich
+- **Abfahrt Kirchberg Richtung Italien:** ⚠️ FLEXIBEL — nur die **Uhrzeit** ist flexibel, das **Datum 22.09. ist FIX**
+
+> **Für Claude bei jeder Neuberechnung prüfen:**
+> 1. Ist eine frühere Abfahrt (z.B. 13:00 statt 15:00) möglich, wenn Kirchberg-Programm früher endet?
+> 2. Welche Ankunftszeit ergibt sich daraus in San Zeno di Montagna — noch vor Dunkelheit?
+> 3. Ankunft Folge-Unterkunft muss vor Sonnenuntergang erfolgen (Ausnahme Di 22.9 explizit erlaubt).
+> 4. **Früheste Abfahrt: wenn Vormittagsprogramm Kirchberg beendet** — aktuell geschätzt 15:00.
 
 ## ⚠️ Spezielle Constraints
 
 ### Ankunftszeit-Regeln
 - **Standardregel:** Ankunft vor Sonnenuntergang
-- **Ausnahme Di 22.9:** Ankunft in Dunkelheit OK (späte Abfahrt 15:00 Kirchberg)
+- **Ausnahme Di 22.9:** Ankunft in Dunkelheit OK wenn Hotel Übernachtung geplant ist (späte Abfahrt 15:00 Kirchberg)
 - **Ausnahme Fr 2.10:** Heimfahrt darf bis Mitternacht dauern (lange Etappe)
 
 ### Sonnenuntergang Italien (Referenz)
@@ -55,7 +67,7 @@
 
 ## 🚫 Was NICHT geht
 
-- ❌ Abfahrt Kirchberg vor 15:00 am Di 22.9 (Programm vorher)
+- ❌ Abfahrt Kirchberg am Di 22.9 vor Ende des Vormittagsprogramms (frühestens ~13:00–15:00, je nach Programm)
 - ❌ Camping (Komfort-Präferenz)
 - ❌ Ferienwohnung ohne Küche (Selbstversorgung wichtig)
 - ❌ Heimkehr nach Sa 3.10

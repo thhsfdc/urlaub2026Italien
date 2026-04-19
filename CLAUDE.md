@@ -13,7 +13,7 @@ Detaillierte Reiseplanung für einen Roadtrip mit BMW i4 (BEV) von Ottobrunn nac
 
 **Zeitraum:** 18. September – 2. Oktober 2026
 **Personen:** 2
-**Fahrzeug:** BMW i4 (BEV, ~380 km Reichweite, 20 kWh/100 km, CCS DC)
+**Fahrzeug:** BMW i4 (BEV, Reichweite: ~330 km Autobahn / ~350 km gemischt, 20 kWh/100 km, CCS DC)
 
 ## 📁 Repository-Struktur
 
